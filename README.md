@@ -220,11 +220,9 @@ NovaPlatform 是一个基于 **Java 17 + Spring Boot 3** 构建的
 ## 🗂️ 项目结构
 
 ```text
-nova-platform/
-├── common/          # 通用组件（无业务逻辑）
-├── services/        # 核心业务服务
-├── infra/           # Kubernetes / GitOps / Mesh
-├── observability/   # 监控与追踪配置
-├── ai/              # AI 能力模块（隔离）
-├── docs/            # 架构、演进、复盘文档
-└── scripts/         # 本地与自动化脚本。
+## 项目结构
+
+- nova-platform（父工程，管理依赖与模块）
+- common（公共工具与模型）
+- order-service（Spring Boot 服务，可独立运行）
+
